@@ -6,6 +6,10 @@ Welcome to the OLI_WSB_UploadImage wiki!
 
 Request 
 
+form-data - multiformat 
+
+imagen : file-upload-image
+
 POST : http://localhost:8080/OLI_WSB_UploadImage/rest/imageServices/uploadImage/ 
 
 
