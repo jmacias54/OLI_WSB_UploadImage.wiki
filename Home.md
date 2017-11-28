@@ -1,6 +1,31 @@
 Welcome to the OLI_WSB_UploadImage wiki!
 
 
+
+[ uploadImage ]
+
+
+Request 
+
+form-data - uploadGaleria
+
+imagen : file-upload-image
+
+POST : http://dev-unotv.tmx-internacional.net/OLI_WSB_UploadImage/rest/imageServices/uploadGaleria/
+
+
+Response : 
+
+```json
+{
+    "pathGallery": "http://dev-unotv.tmx-internacional.net/pyeong-chang/imagenes_galeria",
+    "nameGalleryImage": "35-GaleriaUno.jpg"
+}
+```
+
+
+
+
 [ uploadImage ]
 
 
